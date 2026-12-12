@@ -1,5 +1,5 @@
 <h1 align="center">Hi there <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="30px"/> i'm Artur Guerra</h1>
-<h3 align="center">Passionate full-stack developer from Brazil</h3>
+<h3 align="center">Passionate sênior full-stack software engineer from Brazil</h3>
 
 ## <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="28"> About Me
 
